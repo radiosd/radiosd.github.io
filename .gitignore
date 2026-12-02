@@ -32,7 +32,6 @@ _asset_bundler_cache
 _site
 
 # only tracked locally
-_notebooks/
 _rgr
 
 # syncthing files
