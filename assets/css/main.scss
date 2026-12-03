@@ -26,3 +26,39 @@ search: false
   background-color: #0051a8;
   transform: translateY(-1px);
 }
+
+/* Targets ONLY tables that do NOT have a 3rd column */
+.table-two-thirds .page__content table:not(:has(th:nth-child(3))) {
+  table-layout: fixed;
+  width: 100%;
+  display: table;
+}
+
+.table-two-thirds .page__content table:not(:has(th:nth-child(3))) th:nth-child(1),
+.table-two-thirds .page__content table:not(:has(th:nth-child(3))) td:nth-child(1) {
+  width: 64%;
+}
+
+.table-two-thirds .page__content table:not(:has(th:nth-child(3))) th:nth-child(2),
+.table-two-thirds .page__content table:not(:has(th:nth-child(3))) td:nth-child(2) {
+  width: 36%;
+}
+
+.table-two-thirds .page__content table:not(:has(th:nth-child(3))) th,
+.table-two-thirds .page__content table:not(:has(th:nth-child(3))) td {
+  overflow-wrap: anywhere;
+}
+
+/* Stack columns vertically on mobile screens */
+@media (max-width: 600px) {
+  .table-two-thirds .page__content table:not(:has(th:nth-child(3))),
+  .table-two-thirds .page__content table:not(:has(th:nth-child(3))) thead,
+  .table-two-thirds .page__content table:not(:has(th:nth-child(3))) tbody,
+  .table-two-thirds .page__content table:not(:has(th:nth-child(3))) th,
+  .table-two-thirds .page__content table:not(:has(th:nth-child(3))) td,
+  .table-two-thirds .page__content table:not(:has(th:nth-child(3))) tr {
+    display: block;
+    width: 100% !important;
+  }
+}
+
