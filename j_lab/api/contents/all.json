@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-05T22:30:04.879391Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-05T22:28:23.816393Z",
+      "mimetype": null,
+      "name": "DFT_Basics_2.ipynb",
+      "path": "DFT_Basics_2.ipynb",
+      "size": 266469,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-05T22:30:04.879391Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-05T22:30:04.879391Z",
+  "mimetype": null,
+  "name": "",
+  "path": "",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
