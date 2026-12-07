@@ -4,7 +4,7 @@ layout: single
 classes: wide
 sidebar:
 - title: Book Recomendations
-- text: See also<br>[__Historic__](../historic-papers)<br>[__SDR__](../sdr/)<br>[__Python__](../python)
+- text: See also<br>[__Historic__](../historic-papers)<br>[__SDR__](../sdr/)<br>[__Python__](../python)<br>[__Jupyter__](../jupyter-notebooks)
 ---
 
 ## Radio History

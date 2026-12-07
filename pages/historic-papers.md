@@ -3,7 +3,7 @@ layout: single
 classes: wide
 sidebar:
  - title: "Classic References"
- - text: "See also<br>[__SDR__](../sdr)<br>[__Python__](../python)<br>[__Books__](../books)"
+ - text: "See also<br>[__SDR__](../sdr)<br>[__Python__](../python)<br>[__Jupyter__](../jupyter-notebooks)<br>[__Books__](../books)"
 ---
 
 |[Maxwell](../assets/pdf/downloads/MathematicalClassificationofPhysicalQuantities_Maxwell.pdf) |First description and rational for the curl operator |
