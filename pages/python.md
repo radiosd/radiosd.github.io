@@ -3,7 +3,7 @@ layout: single
 classes: wide
 sidebar:
 - title: Python
-- text: See also<br>[__Historic__](../historic-papers)<br>[__SDR__](../sdr)<br>[__Books__](../books)
+- text: See also<br>[__Historic__](../historic-papers)<br>[__SDR__](../sdr)<br>[__Jupyter__](../jupyter-notebooks)<br>[__Books__](../books)
 ---
 
 [Python101](../assets/pdf/downloads/Python-as-the-next-matlab-v2.pdf)| Comprehensive introduction to python for scientific computing

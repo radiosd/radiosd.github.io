@@ -6,6 +6,8 @@ sidebar:
   text: Links on the web come and go, so I have saved the pdfs here for others to
     use and keep for themselves. The list is now getting quite long, so it has been
     broken out into broad categories.
+- title: Jupyter
+  text: These are downloadable, rather than downloads.  The notebook pages contain active code in a Jupyter Lite frame.   From there they can be downloaded.
 ---
 
 [__Historic__](../pages/historic-papers.md)
@@ -21,6 +23,9 @@ Not wishing to get into flame wars about programming languages, this is an unaba
 I discovered Python over 20 years ago and gave up on all other programming for the simple reason that I found 
 that it helped me get things done.  Then, when I started running a small business, the fact that it is absolutely free, has a tremendous 
 libraries with a vibrant and helpful community just solidified that choice.
+
+[__Jupyter Notebooks__](../pages/jupyter-notebooks.md)
+More Python! This time as *live* notebooks that I have found temendously useful to share technical ideas.  Not only is the code there to see and understand, but it can be *played with* as it were, to better understand the principles involved.  These are a few notebooks that I think are useful, some underpin details in other blog posts.
 
 [__Books__](../pages/books.md)
 Not strictly speaking downloads, but these are a few non-technical books about technology that I have found 

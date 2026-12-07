@@ -13,7 +13,7 @@ sidebar:
   text:  You can edit cells and re-run to explore the code given.<br>Use shift+enter to execute any new cell and observe the changes.<br><br>Try changing to y = x^3<br>Try adding a line *plt.grid()*<br>Or uncomment the plot title command
 ---
 <iframe
-  src="{{ '/j_lab/notebooks/index.html?path=BasicJupyterNB.ipynb' | relative_url }}"
+  src="{{ '/j_lab/notebooks/index.html?path=BasicJupyterNB.ipynb&reset' | relative_url }}"
   width="100%"
   height="750px"
   style="border: 1px solid #d0d7de; border-radius: 6px;"
