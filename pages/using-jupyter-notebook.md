@@ -8,8 +8,8 @@ sidebar:
 - title: "See Also:"
   text: A basic [notebook](../a-basic-notebook)
 ---
-Each Jupyter notebook is a python script that helps illustrate some idea. It is broken down into cells containing useful logical blocks of code that encapsulate key concepts.  This grouping enables experimentation, changing variables or specific calculation steps, that helps understand the underlying princliples.
-
+Each Jupyter notebook is a python script that helps illustrate some idea. It is broken down into cells containing useful logical blocks of code that encapsulate key concepts.  This grouping enables experimentation, changing variables or specific calculation steps, that helps understand the underlying principles.
+# Page interaction
 When a notebook first loads it simply displays the status of execution when last saved.  It does **not** initially run any cells. Also, while cells can be executed in any order, since cells generally depend on the results from previous ones, it is necessary to first run all cells to get things properly initialised.  
  - Press *Run `|` Run all cells*
 
@@ -29,3 +29,8 @@ Once that is done the experimentation and discovery can begin.
    - e.g. if you change a variable name the old variable name will persist with the old value
    - any subsequent cell retaining the old name will then give an unexpected result
 - You can reset all by selecting *Kernel `|` Restart Kernel and Run All Cells*
+
+# Working with notebooks
+Notebooks are kept locally in a browser sandbox, and any edits are saves there for that session.  You can revert to the website original using the **Reset / Revert** icon in the notebook toolbar.
+
+You can also use the toolbar to safely download the notebook  via **File `|` Download**. 

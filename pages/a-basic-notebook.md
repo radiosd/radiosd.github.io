@@ -6,7 +6,7 @@ layout: single
 classes: wide
 sidebar:
 -  title: Jupyter Lite
-   text: This is a live Jupyter notebook.<br>The initial view shows the results from the last time, nothing has actually been executed.<br> See also [help](../using-jupyter-notebook) for more information.
+   text: This is a live Jupyter notebook.<br>The initial view shows no results and nothing has actually been executed.<br> See also [help](../using-jupyter-notebook) for more information.
 -  title: Starting
    text: Press *Run `|` Run All Cells*<br>This runs things in the correct sequence once, producing all initial results correctly.  Note that the first run can take a little time to execute because it has to load all the libraries.<br>But after that it is more responsive.
 - title: Experiment
