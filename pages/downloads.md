@@ -9,7 +9,7 @@ sidebar:
 - title: Jupyter
   text: These are downloadable, rather than downloads.  The notebook pages contain active code in a Jupyter Lite frame.   From there they can be downloaded.
 - title: Books
-  text: This book [Sdr4Engineers](https://www.analog.com/en/resources/technical-books/software-defined-radio-for-engineers.html) is downloadable.
+  text: This book [Sdr4Engineers](..assets/pdf/downloads/Sdr4Engineers.pdf) is downloadable.
 ---
 
 [__Historic__](../pages/historic-papers.md)
