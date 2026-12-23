@@ -15,11 +15,12 @@ When a notebook first loads it simply displays the status of execution when last
 
 Once that is done the experimentation and discovery can begin.
 - All cells display an output that is the result of the last statement in the cell
-  - Remember all python statements return a result or None, which outputs nothing
+  - Remember all python statements return a result or None; which outputs nothing
 - Only one cell is selected at any one time, highlighted by a blue bar on the left hand edge  
 - Clicking in the cell allows the content to be edited
   - keystrokes are then entered into the cell and the blue bar changes to orange
   - use the tab key to trigger code completion tips 
+  - clicking on another cell shift the selection to that without execution
 - contol+enter or shift+enter ends the edit and executes the cell showing the new result
    - control+enter executes the cell retaining the selection
    - shift+enter executes and moves the selection to the next cell
