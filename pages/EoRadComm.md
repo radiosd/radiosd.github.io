@@ -1,6 +1,6 @@
 ---
 title: Essentials of Radio Communications
-layout: "single"
+layout: single
 classes: wide
 ---
 There is a [downloadable](../assets/pdf/CourseInfo/ThreeDayEssentialsOutline.pdf) summary of the course.

@@ -1,5 +1,7 @@
 ---
 title: DSP Essentials
+layout: single
+classes: wide
 ---
 
 This is an excellent introductions to the key ideas in DSP.  There are 4 chapters, each with several parts, but all are concise and packed with information.  Some of the more tricky concepts have great animations to help bolster the explanations.
